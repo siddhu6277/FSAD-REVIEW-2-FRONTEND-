@@ -1,0 +1,228 @@
+.student-dashboard {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-tabs {
+  display: flex;
+  background: #f5f5f5;
+  border-bottom: 2px solid #eee;
+}
+
+.tab {
+  flex: 1;
+  padding: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: #666;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.tab:hover {
+  color: #667eea;
+  background: rgba(102, 126, 234, 0.05);
+}
+
+.tab.active {
+  color: #667eea;
+  background: white;
+  border-bottom-color: #667eea;
+}
+
+.error-banner {
+  background: #fee;
+  color: #c33;
+  padding: 15px 20px;
+  margin: 20px;
+  border-radius: 6px;
+  border-left: 4px solid #c33;
+}
+
+.browse-section {
+  padding: 30px;
+}
+
+.search-box {
+  margin-bottom: 30px;
+}
+
+.search-box input {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 15px;
+  border: 2px solid #eee;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.registered-section {
+  padding: 30px;
+}
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.registered-course {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+}
+
+.course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.course-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.course-id {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.course-instructor {
+  font-size: 13px;
+  opacity: 0.9;
+  margin: 5px 0;
+}
+
+.course-time {
+  font-size: 12px;
+  opacity: 0.85;
+  margin: 5px 0;
+}
+
+.course-location {
+  font-size: 12px;
+  opacity: 0.85;
+  margin: 5px 0;
+}
+
+.course-credits {
+  font-size: 12px;
+  opacity: 0.85;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.drop-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 13px;
+}
+
+.drop-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.no-courses {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+}
+
+.no-courses p {
+  font-size: 16px;
+  margin: 0;
+}
+
+.loading {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  color: #666;
+  border-radius: 12px;
+}
+
+.favorites-section,
+.waitlist-section {
+  padding: 30px;
+}
+
+.section-header {
+  margin-bottom: 25px;
+}
+
+.section-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.waitlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.waitlist-item {
+  background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.waitlist-item h4 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+}
+
+.waitlist-item p {
+  margin: 0;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .courses-grid,
+  .schedule-grid,
+  .waitlist-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .browse-section,
+  .registered-section,
+  .favorites-section,
+  .waitlist-section {
+    padding: 20px;
+  }
+}

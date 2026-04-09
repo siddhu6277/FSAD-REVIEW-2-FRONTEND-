@@ -1,0 +1,136 @@
+.grades-page {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+.grades-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.grades-header h2 {
+  margin: 0;
+}
+
+.gpa-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.gpa-card p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.gpa-card h3 {
+  margin: 10px 0 0 0;
+  font-size: 32px;
+}
+
+.grades-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 30px;
+}
+
+.grade-stats {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.grade-stats h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.stat-item {
+  display: grid;
+  grid-template-columns: 30px 1fr 30px;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.stat-bar {
+  height: 8px;
+  background: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.stat-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.grades-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.grades-table thead {
+  background: #f5f5f5;
+}
+
+.grades-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #ddd;
+  font-size: 13px;
+}
+
+.grades-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+.grades-table tbody tr:hover {
+  background: #f9f9f9;
+}
+
+.grade-A { color: #27ae60; font-weight: 700; }
+.grade-B { color: #3498db; font-weight: 700; }
+.grade-C { color: #f39c12; font-weight: 700; }
+.grade-D { color: #e74c3c; font-weight: 700; }
+.grade-F { color: #c0392b; font-weight: 700; }
+
+.no-data {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+}
+
+.loading {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  color: #666;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .grades-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grades-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
